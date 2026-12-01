@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpUdp.Shared", "TcpUdp.Shared\TcpUdp.Shared.csproj", "{2DFD7A5A-AD77-42DA-A5FC-4D6BA95B4CB1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpUdp.Server", "TcpUdp.Server\TcpUdp.Server.csproj", "{5EE97DA1-4059-462B-B18D-E75E47788EC5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpUdp.Client", "TcpUdp.Client\TcpUdp.Client.csproj", "{B93F2654-0465-4A33-9742-2566A9D2D7BE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2DFD7A5A-AD77-42DA-A5FC-4D6BA95B4CB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DFD7A5A-AD77-42DA-A5FC-4D6BA95B4CB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DFD7A5A-AD77-42DA-A5FC-4D6BA95B4CB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DFD7A5A-AD77-42DA-A5FC-4D6BA95B4CB1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5EE97DA1-4059-462B-B18D-E75E47788EC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5EE97DA1-4059-462B-B18D-E75E47788EC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5EE97DA1-4059-462B-B18D-E75E47788EC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5EE97DA1-4059-462B-B18D-E75E47788EC5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B93F2654-0465-4A33-9742-2566A9D2D7BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B93F2654-0465-4A33-9742-2566A9D2D7BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B93F2654-0465-4A33-9742-2566A9D2D7BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B93F2654-0465-4A33-9742-2566A9D2D7BE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

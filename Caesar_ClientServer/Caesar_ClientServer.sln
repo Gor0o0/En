@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Caesar.Common", "Caesar.Common\Caesar.Common.csproj", "{0F4E7B5D-2A61-4265-A44B-945D15284A3D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Caesar.Server", "Caesar.Server\Caesar.Server.csproj", "{F61C349E-7E25-4BAC-8F08-E267386C2999}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Caesar.Client", "Caesar.Client\Caesar.Client.csproj", "{9D3F8C0E-6929-4BE2-B405-C08F7A641112}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0F4E7B5D-2A61-4265-A44B-945D15284A3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F4E7B5D-2A61-4265-A44B-945D15284A3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F4E7B5D-2A61-4265-A44B-945D15284A3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F4E7B5D-2A61-4265-A44B-945D15284A3D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F61C349E-7E25-4BAC-8F08-E267386C2999}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F61C349E-7E25-4BAC-8F08-E267386C2999}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F61C349E-7E25-4BAC-8F08-E267386C2999}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F61C349E-7E25-4BAC-8F08-E267386C2999}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D3F8C0E-6929-4BE2-B405-C08F7A641112}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D3F8C0E-6929-4BE2-B405-C08F7A641112}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D3F8C0E-6929-4BE2-B405-C08F7A641112}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D3F8C0E-6929-4BE2-B405-C08F7A641112}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
