@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.20)
+project(RpsTcp LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_executable(RpsServer Server.cpp)
+add_executable(RpsClient Client.cpp)
+target_link_libraries(RpsServer PRIVATE ws2_32)
+target_link_libraries(RpsClient PRIVATE ws2_32)
